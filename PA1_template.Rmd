@@ -5,7 +5,7 @@
 This report summarizes an anonymous person's activity-monitor data for October and November 2012. It compares daily totals before and after filling in missing step counts and examines weekday and weekend activity profiles.
 
 ```{r setup, echo=TRUE}
-knitr::opts_chunk$set(echo = TRUE, fig.path = "figure/",
+knitr::opts_chunk$set(echo = TRUE, fig.path = "",
                       fig.width = 8, fig.height = 4.5, dpi = 120)
 number <- function(x) formatC(x, format = "f", digits = 2, big.mark = ",")
 minutes <- function(hhmm) (hhmm %/% 100) * 60 + hhmm %% 100
