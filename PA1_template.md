@@ -6,7 +6,7 @@ This report summarizes an anonymous person's activity-monitor data for October a
 
 
 ``` r
-knitr::opts_chunk$set(echo = TRUE, fig.path = "figure/",
+knitr::opts_chunk$set(echo = TRUE, fig.path = "",
                       fig.width = 8, fig.height = 4.5, dpi = 120)
 number <- function(x) formatC(x, format = "f", digits = 2, big.mark = ",")
 minutes <- function(hhmm) (hhmm %/% 100) * 60 + hhmm %% 100
@@ -63,7 +63,7 @@ hist(daily$steps, breaks = bins, include.lowest = TRUE,
      ylab = "Days")
 ```
 
-![Distribution of observed daily step totals.](figure/observed-histogram-1.png)
+![Distribution of observed daily step totals.](observed-histogram-1.png)
 
 ## Average daily activity pattern
 
@@ -81,7 +81,7 @@ axis(1, at = clock_ticks, labels = clock_labels)
 points(peak$minute, peak$steps, pch = 19, col = "#B65235")
 ```
 
-![Mean observed steps for each five-minute interval across days.](figure/activity-pattern-1.png)
+![Mean observed steps for each five-minute interval across days.](activity-pattern-1.png)
 
 The busiest five-minute interval began at **08:35** (interval 835), with **206.17 steps** on average.
 
@@ -117,7 +117,7 @@ hist(daily_complete$steps, breaks = bins, include.lowest = TRUE,
      ylab = "Days")
 ```
 
-![Distribution of daily step totals after filling missing intervals.](figure/imputed-histogram-1.png)
+![Distribution of daily step totals after filling missing intervals.](imputed-histogram-1.png)
 
 ## Weekday and weekend activity
 
@@ -146,7 +146,7 @@ for (group in levels(by_day_type$day_type)) {
 mtext("Time of day", side = 1, outer = TRUE, line = 0)
 ```
 
-![Mean steps per five-minute interval on weekdays and weekends.](figure/weekday-weekend-1.png)
+![Mean steps per five-minute interval on weekdays and weekends.](weekday-weekend-1.png)
 
 ``` r
 par(saved_par)
